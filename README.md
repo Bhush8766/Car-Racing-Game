@@ -50,6 +50,8 @@ Then open http://localhost:8000
 ## Built with
 HTML, CSS, JavaScript and [Three.js](https://threejs.org/) r128.
 
+## Developed By : Bhushan Ahire
+
 <img width="1920" height="965" alt="Screenshot 2026-12-22 150949" src="https://github.com/user-attachments/assets/a30c5e3b-3444-444c-ba39-b92eeae970d9" />
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
