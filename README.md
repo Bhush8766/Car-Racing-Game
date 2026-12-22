@@ -4,35 +4,48 @@ A 3D car racing game that runs in the browser. Dodge traffic, collect coins and 
 
 **[Play it here](https://neonrushmobile.vercel.app)**
 
-![Main menu](<img width="1920" height="965" alt="Screenshot 2026-12-22 150949" src="https://github.com/user-attachments/assets/a1f0f2dc-4477-4da1-bc81-267c84c341c3" />
-)
-
-| Race start | Nitro boost |
-|---|---|
-| ![Countdown at the start of level 1](screenshots/start.png) | ![Nitro boost with steering wheel control](screenshots/nitro.png) |
+## How to play
+1. Pick a car: Sedan (balanced), Sports car (fast) or SUV (easy grip).
+2. Press **Start race**.
+3. Dodge traffic and reach the finish line before you lose all 3 lives.
+4. Pass cars closely to build a near-miss combo for extra score and nitro.
 
 ## Features
-- Levels with a finish line that gets farther and traffic that gets tougher
-- 6 scenes: Day, Sunset, Neon night, Desert, Snow, Rain city
-- 3 cars and unlockable paint colors
-- Near-miss combos, nitro, shield and coin magnet
-- Saved progress, engine sound, keyboard and touch controls
-- Installable on Android and iPhone home screens
+- Levels with a longer finish line and tougher traffic each time
+- 6 scenes: Day, Sunset, Neon night, Desert, Snow and Rain city (less grip)
+- Shield and coin magnet power-ups
+- Unlockable paint colors: Purple (30 coins), Emerald (80), Gold (150)
+- Saved level, score, coins and best score
+- Engine sound with a mute button
 
 ## Controls
-| Action | Keyboard | Phone |
+| Action | Keyboard | Touch |
 |---|---|---|
-| Steer | A/D or arrow keys | Arrows or steering wheel |
+| Steer | A / D or arrow keys | Arrow buttons or steering wheel |
 | Brake | S or down arrow | BRK |
 | Nitro | Space | N₂O |
 | Pause | P | |
-| Switch steering | C | Steering button |
+| Switch steering mode | C | Steering / Arrows button |
+
+## Install on your phone
+- **Android (Chrome):** open the game, tap the menu, then **Add to Home screen**.
+- **iPhone (Safari):** open the game, tap **Share**, then **Add to Home Screen**.
 
 ## Run locally
 ```bash
+git clone https://github.com/YOUR-USERNAME/neon-rush-3d.git
+cd neon-rush-3d
 python -m http.server 8000
 ```
 Then open http://localhost:8000
+
+## Project files
+| File | Purpose |
+|---|---|
+| `index.html` | The whole game |
+| `manifest.json` | Home screen app settings |
+| `sw.js` | Offline caching |
+| `icon-192.png`, `icon-512.png` | App icons |
 
 ## Built with
 HTML, CSS, JavaScript and [Three.js](https://threejs.org/) r128.
