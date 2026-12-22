@@ -38,3 +38,13 @@ Then open http://localhost:8000
 HTML, CSS, JavaScript and [Three.js](https://threejs.org/) r128.
 
 <img width="1920" height="965" alt="Screenshot 2026-12-22 150949" src="https://github.com/user-attachments/assets/a30c5e3b-3444-444c-ba39-b92eeae970d9" />
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+<img width="1920" height="1020" alt="Screenshot 2026-12-22 151031" src="https://github.com/user-attachments/assets/51624ee6-18d8-40a7-8fa5-6a99a49ab3f0" />
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+<img width="1920" height="1020" alt="Screenshot 2026-12-22 151102" src="https://github.com/user-attachments/assets/ec77a728-b4c2-4c90-9bff-13b635b0c23c" />
+
+
