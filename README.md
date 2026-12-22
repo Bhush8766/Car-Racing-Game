@@ -2,11 +2,13 @@
 
 A 3D car racing game that runs in the browser. Dodge traffic, collect coins and reach the finish line to unlock the next level.
 
+**[Play it here](https://neonrushmobile.vercel.app)**
+
 ![Main menu](screenshots/menu.png)
 
-| Day | Neon night |
+| Race start | Nitro boost |
 |---|---|
-| ![Day level](screenshots/day.png) | ![Night level](screenshots/night.png) |
+| ![Countdown at the start of level 1](screenshots/start.png) | ![Nitro boost with steering wheel control](screenshots/nitro.png) |
 
 ## Features
 - Levels with a finish line that gets farther and traffic that gets tougher
