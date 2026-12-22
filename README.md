@@ -4,7 +4,8 @@ A 3D car racing game that runs in the browser. Dodge traffic, collect coins and 
 
 **[Play it here](https://neonrushmobile.vercel.app)**
 
-![Main menu](screenshots/menu.png)
+![Main menu](<img width="1920" height="965" alt="Screenshot 2026-12-22 150949" src="https://github.com/user-attachments/assets/a1f0f2dc-4477-4da1-bc81-267c84c341c3" />
+)
 
 | Race start | Nitro boost |
 |---|---|
@@ -35,3 +36,5 @@ Then open http://localhost:8000
 
 ## Built with
 HTML, CSS, JavaScript and [Three.js](https://threejs.org/) r128.
+
+<img width="1920" height="965" alt="Screenshot 2026-12-22 150949" src="https://github.com/user-attachments/assets/a30c5e3b-3444-444c-ba39-b92eeae970d9" />
